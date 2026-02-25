@@ -1,0 +1,204 @@
+{
+  "creator": "Anonymous",
+  "presets": [
+    {
+      "preset": {
+        "id": "110c6d7b-8dd3-4be5-bd4f-9cbe0344ff36",
+        "name": "Zinearama - Blue",
+        "adjustments": {
+          "blacks": -83,
+          "brightness": 0.31,
+          "centré": -10,
+          "chromaticAberrationBlueYellow": 0,
+          "chromaticAberrationRedCyan": 0,
+          "clarity": 78,
+          "colorCalibration": {
+            "blueHue": 0,
+            "blueSaturation": 0,
+            "greenHue": 0,
+            "greenSaturation": 0,
+            "redHue": 0,
+            "redSaturation": 0,
+            "shadowsTint": 0
+          },
+          "colorGrading": {
+            "balance": 0,
+            "blending": 11,
+            "highlights": {
+              "h": 0,
+              "lum": 0,
+              "luminance": 49,
+              "s": 0
+            },
+            "midtones": {
+              "h": 0,
+              "lum": 0,
+              "luminance": 96,
+              "s": 0
+            },
+            "shadows": {
+              "h": 0,
+              "lum": 0,
+              "luminance": 54,
+              "s": 0
+            }
+          },
+          "colorNoiseReduction": 0,
+          "contrast": 100,
+          "curves": {
+            "blue": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 180.55360599926408,
+                "y": 92.313336682753
+              },
+              {
+                "x": 255,
+                "y": 255
+              }
+            ],
+            "green": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 63.96384537598865,
+                "y": 0
+              },
+              {
+                "x": 111.0276672429462,
+                "y": 0
+              },
+              {
+                "x": 254.99,
+                "y": 0
+              },
+              {
+                "x": 255,
+                "y": 255
+              }
+            ],
+            "luma": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 104.60988225450905,
+                "y": 44.70781897107091
+              },
+              {
+                "x": 131.35065303966397,
+                "y": 187.5243721061172
+              },
+              {
+                "x": 235.10484368606504,
+                "y": 65.40587015006312
+              }
+            ],
+            "red": [
+              {
+                "x": 171.9965593480145,
+                "y": 0
+              },
+              {
+                "x": 254.99,
+                "y": 0
+              },
+              {
+                "x": 255,
+                "y": 0
+              }
+            ]
+          },
+          "dehaze": 80,
+          "enableNegativeConversion": false,
+          "exposure": -2.13,
+          "filmBaseColor": "#ff8800",
+          "flareAmount": 23,
+          "glowAmount": 85,
+          "grainAmount": 100,
+          "grainRoughness": 100,
+          "grainSize": 50,
+          "halationAmount": 34,
+          "highlights": -78,
+          "hsl": {
+            "aquas": {
+              "hue": 0,
+              "luminance": -25,
+              "saturation": 0
+            },
+            "blues": {
+              "hue": 0,
+              "luminance": -40,
+              "saturation": 0
+            },
+            "greens": {
+              "hue": 0,
+              "luminance": -5,
+              "saturation": 0
+            },
+            "magentas": {
+              "hue": 0,
+              "luminance": 0,
+              "saturation": 0
+            },
+            "oranges": {
+              "hue": 0,
+              "luminance": 20,
+              "saturation": 0
+            },
+            "purples": {
+              "hue": 0,
+              "luminance": 0,
+              "saturation": 0
+            },
+            "reds": {
+              "hue": 100,
+              "luminance": 0,
+              "saturation": 0
+            },
+            "yellows": {
+              "hue": 2,
+              "luminance": 10,
+              "saturation": 0
+            }
+          },
+          "lumaNoiseReduction": 0,
+          "lutIntensity": 100,
+          "lutName": null,
+          "lutPath": null,
+          "lutSize": 0,
+          "negativeBlueBalance": 0,
+          "negativeGreenBalance": 0,
+          "negativeRedBalance": 0,
+          "saturation": -100,
+          "sectionVisibility": {
+            "basic": true,
+            "color": true,
+            "curves": true,
+            "details": true,
+            "effects": true
+          },
+          "shadows": 95,
+          "sharpness": 39,
+          "showClipping": false,
+          "structure": 98,
+          "temperature": 0,
+          "tint": 0,
+          "toneMapper": "agx",
+          "vibrance": 0,
+          "vignetteAmount": -40,
+          "vignetteFeather": 39,
+          "vignetteMidpoint": 50,
+          "vignetteRoundness": 0,
+          "whites": 28
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "creator": "Anonymous",
+  "presets": [
+    {
+      "preset": {
+        "id": "eb9dc48c-2715-4b30-a916-eb98fe913363",
+        "name": "Coda Cold",
+        "adjustments": {
+          "blacks": -10,
+          "brightness": 0,
+          "centré": 0,
+          "chromaticAberrationBlueYellow": 0,
+          "chromaticAberrationRedCyan": 0,
+          "clarity": -7,
+          "colorCalibration": {
+            "blueHue": 0,
+            "blueSaturation": 0,
+            "greenHue": 0,
+            "greenSaturation": 0,
+            "redHue": 0,
+            "redSaturation": 0,
+            "shadowsTint": 0
+          },
+          "colorGrading": {
+            "balance": 0,
+            "blending": 50,
+            "highlights": {
+              "hue": 0,
+              "luminance": -4,
+              "saturation": 0
+            },
+            "midtones": {
+              "hue": 0,
+              "luminance": 0,
+              "saturation": 0
+            },
+            "shadows": {
+              "hue": 0,
+              "luminance": 2,
+              "saturation": 0
+            }
+          },
+          "colorNoiseReduction": 0,
+          "contrast": 12,
+          "curves": {
+            "blue": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 81.29194318687094,
+                "y": 121.70456304037802
+              },
+              {
+                "x": 255,
+                "y": 255
+              }
+            ],
+            "green": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 255,
+                "y": 255
+              }
+            ],
+            "luma": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 83.43120484968334,
+                "y": 73.0641427697463
+              },
+              {
+                "x": 114.45049896046304,
+                "y": 101.8344212754576
+              },
+              {
+                "x": 154.0268397224923,
+                "y": 163.10066539836242
+              },
+              {
+                "x": 255,
+                "y": 255
+              }
+            ],
+            "red": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 255,
+                "y": 255
+              }
+            ]
+          },
+          "dehaze": -4,
+          "enableNegativeConversion": false,
+          "exposure": 0.08,
+          "filmBaseColor": "#ff8800",
+          "flareAmount": 0,
+          "glowAmount": 0,
+          "grainAmount": 39,
+          "grainRoughness": 48,
+          "grainSize": 22,
+          "halationAmount": 9,
+          "highlights": 0,
+          "hsl": {
+            "aquas": {
+              "hue": 0,
+              "luminance": 22,
+              "saturation": 16
+            },
+            "blues": {
+              "hue": 0,
+              "luminance": 7,
+              "saturation": 17
+            },
+            "greens": {
+              "hue": 0,
+              "luminance": 20,
+              "saturation": 19
+            },
+            "magentas": {
+              "hue": 0,
+              "luminance": -3,
+              "saturation": -4
+            },
+            "oranges": {
+              "hue": 0,
+              "luminance": -16,
+              "saturation": -26
+            },
+            "purples": {
+              "hue": 0,
+              "luminance": 0,
+              "saturation": -12
+            },
+            "reds": {
+              "hue": 0,
+              "luminance": -12,
+              "saturation": -39
+            },
+            "yellows": {
+              "hue": 0,
+              "luminance": 4,
+              "saturation": 4
+            }
+          },
+          "lumaNoiseReduction": 0,
+          "lutIntensity": 100,
+          "lutName": null,
+          "lutPath": null,
+          "lutSize": 0,
+          "negativeBlueBalance": 0,
+          "negativeGreenBalance": 0,
+          "negativeRedBalance": 0,
+          "saturation": -28,
+          "sectionVisibility": {
+            "basic": true,
+            "color": true,
+            "curves": true,
+            "details": true,
+            "effects": true
+          },
+          "shadows": -5,
+          "sharpness": 13,
+          "showClipping": false,
+          "structure": -4,
+          "temperature": -5,
+          "tint": -6,
+          "toneMapper": "agx",
+          "vibrance": 2,
+          "vignetteAmount": -30,
+          "vignetteFeather": 52,
+          "vignetteMidpoint": 51,
+          "vignetteRoundness": 22,
+          "whites": 8
+        }
+      }
+    }
+  ]
+}
