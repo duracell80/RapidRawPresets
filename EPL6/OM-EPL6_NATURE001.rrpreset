@@ -1,0 +1,168 @@
+{
+  "creator": "Anonymous",
+  "presets": [
+    {
+      "preset": {
+        "id": "3a37ee70-b79f-4c14-ad49-6721a7c5a98a",
+        "name": "OM-EPL6_NATURE001",
+        "adjustments": {
+          "blacks": -39,
+          "brightness": 0,
+          "centré": 0,
+          "chromaticAberrationBlueYellow": 0,
+          "chromaticAberrationRedCyan": 0,
+          "clarity": 10,
+          "colorCalibration": {
+            "blueHue": 0,
+            "blueSaturation": 0,
+            "greenHue": 0,
+            "greenSaturation": 0,
+            "redHue": 0,
+            "redSaturation": 0,
+            "shadowsTint": 0
+          },
+          "colorGrading": {
+            "balance": 0,
+            "blending": 49,
+            "highlights": {
+              "hue": 0,
+              "luminance": -5,
+              "saturation": 0
+            },
+            "midtones": {
+              "hue": 27,
+              "luminance": 0,
+              "saturation": 48
+            },
+            "shadows": {
+              "hue": 98,
+              "luminance": -5,
+              "saturation": 7
+            }
+          },
+          "colorNoiseReduction": 0,
+          "contrast": 0,
+          "curves": {
+            "blue": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 255,
+                "y": 255
+              }
+            ],
+            "green": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 255,
+                "y": 255
+              }
+            ],
+            "luma": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 255,
+                "y": 255
+              }
+            ],
+            "red": [
+              {
+                "x": 0,
+                "y": 0
+              },
+              {
+                "x": 255,
+                "y": 255
+              }
+            ]
+          },
+          "dehaze": 1,
+          "exposure": 0.39,
+          "flareAmount": 0,
+          "glowAmount": 0,
+          "grainAmount": 0,
+          "grainRoughness": 50,
+          "grainSize": 25,
+          "halationAmount": 0,
+          "highlights": -11,
+          "hsl": {
+            "aquas": {
+              "hue": 0,
+              "luminance": 0,
+              "saturation": 0
+            },
+            "blues": {
+              "hue": 0,
+              "luminance": 0,
+              "saturation": 20
+            },
+            "greens": {
+              "hue": 0,
+              "luminance": 0,
+              "saturation": 31
+            },
+            "magentas": {
+              "hue": 0,
+              "luminance": 0,
+              "saturation": 0
+            },
+            "oranges": {
+              "hue": 0,
+              "luminance": 0,
+              "saturation": 36
+            },
+            "purples": {
+              "hue": 0,
+              "luminance": 0,
+              "saturation": 0
+            },
+            "reds": {
+              "hue": -1,
+              "luminance": 7,
+              "saturation": 11
+            },
+            "yellows": {
+              "hue": 0,
+              "luminance": 0,
+              "saturation": 17
+            }
+          },
+          "lumaNoiseReduction": 0,
+          "lutIntensity": 100,
+          "lutName": null,
+          "lutPath": null,
+          "lutSize": 0,
+          "saturation": 25,
+          "sectionVisibility": {
+            "basic": true,
+            "color": true,
+            "curves": true,
+            "details": true,
+            "effects": true
+          },
+          "shadows": 0,
+          "sharpness": 44,
+          "showClipping": false,
+          "structure": 14,
+          "temperature": 2,
+          "tint": -12,
+          "toneMapper": "basic",
+          "vibrance": 16,
+          "vignetteAmount": 0,
+          "vignetteFeather": 50,
+          "vignetteMidpoint": 50,
+          "vignetteRoundness": 0,
+          "whites": -3
+        }
+      }
+    }
+  ]
+}
